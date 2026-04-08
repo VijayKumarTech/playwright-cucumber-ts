@@ -1,0 +1,28 @@
+{
+  "name": "playwright-cucumber-ts",
+  "version": "1.0.0",
+  "description": "Playwright Cucumber TypeScript Framework",
+  "main": "index.js",
+  "scripts": {
+    "test": "mkdir -p reports/screenshots && cucumber-js --format progress --format json:reports/cucumber-report.json",
+    "report": "ts-node reporter.ts",
+    "test:report": "mkdir -p reports/screenshots && cucumber-js --format progress --format json:reports/cucumber-report.json ; ts-node reporter.ts",
+    "test:headed": "cucumber-js",
+    "test:login": "cucumber-js --name \"Successful login\"",
+    "test:parallel": "cucumber-js --parallel 2"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.7.0",
+    "@playwright/test": "^1.59.1",
+    "@types/dotenv": "^6.1.1",
+    "@types/node": "^25.5.2",
+    "multiple-cucumber-html-reporter": "^3.9.0",
+    "playwright": "^1.59.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.0",
+    "winston": "^3.19.0"
+  }
+}

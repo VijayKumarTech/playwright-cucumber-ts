@@ -1,0 +1,18 @@
+module.exports = {
+    default: {
+        require: [
+            'features/step-definitions/*.ts',
+            'src/hooks/*.ts'
+        ],
+        requireModule: ['ts-node/register'],
+        format: [
+            'progress',
+            'html:reports/cucumber-report.html',
+            'json:reports/cucumber-report.json'
+        ],
+        paths: ['features/*.feature'],
+        publishQuiet: true
+    }
+};
+
+
